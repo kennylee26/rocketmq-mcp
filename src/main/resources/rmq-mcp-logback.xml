@@ -1,0 +1,4 @@
+<configuration>
+    <!-- RocketMQ shaded logback config for MCP stdio mode: never emit anything to stdout/stderr. -->
+    <root level="OFF"/>
+</configuration>
